@@ -8,6 +8,7 @@ import WhyChooseUs from './components/WhyChooseUs';
 import Testimonials from './components/Testimonials';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
+import { SpeedInsights } from "@vercel/speed-insights/react";
 
 function App() {
   return (
@@ -29,6 +30,7 @@ function App() {
         <Contact />
       </main>
       <Footer />
+      <SpeedInsights />
     </div>
   );
 }
